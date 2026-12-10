@@ -1,0 +1,28 @@
+# File yang tidak boleh disentuh Bob
+
+# Rahasia dan environment
+.env
+.env.*
+!.env.example
+secrets/
+
+# Build output
+.next/
+out/
+dist/
+.vercel/
+
+# Dependensi
+node_modules/
+
+# Coverage dan cache
+coverage/
+.turbo/
+.cache/
+
+# Aset brand (file biner, bukan kode)
+public/brand/
+apps/site/public/brand/
+
+# Apps Script: deploy manual, bukan lewat Bob
+apps-script/*.clasp.json

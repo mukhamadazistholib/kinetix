@@ -1,0 +1,98 @@
+/* kinetix-tokens.css
+ * Token CSS Kinetix — extend Mirotone 5.3.2
+ * Sumber: docs/design/13-design-system.md
+ * Jangan gunakan nilai hex atau px mentah di komponen — selalu pakai var(--token)
+ */
+
+:root {
+  /* ── Warna brand ── */
+  --blue100: #f7f8fc;
+  --blue200: #d9dffc;
+  --blue300: #c7d0fd;
+  --blue400: #97a8fe;
+  --blue500: #7a90fe;
+  --blue600: #3859ff;
+  --blue700: #314cd9;   /* aksi utama */
+  --blue800: #2a41b6;
+  --blue900: #192563;
+
+  /* ── Netral (indigo) ── */
+  --indigo50:  #f5f5f7;  /* surface / background */
+  --indigo100: #c1c3cd;
+  --indigo200: #adb1bd;  /* divider */
+  --indigo300: #979cab;
+  --indigo400: #7f8497;  /* border input */
+  --indigo500: #656b81;  /* teks muted / placeholder */
+  --indigo600: #4a4e5e;  /* teks sekunder */
+  --indigo700: #343741;  /* teks utama */
+  --black:     #090909;
+
+  /* ── Status ── */
+  --green100:  #eaf6e6;
+  --green700:  #1a7b02;
+  --green800:  #175906;
+  --red100:    #fef7f8;
+  --red700:    #9c1825;
+  --red800:    #6b1720;
+  --yellow100: #fffae7;
+  --yellow400: #ffdf6f;
+  --yellow500: #ffd02f;  /* motion trail di logo */
+  --yellow700: #d7b029;
+
+  /* ── Semantic shortcuts ── */
+  --color-action:    var(--blue700);
+  --color-focus:     var(--blue400);
+  --color-text:      var(--indigo700);
+  --color-text-secondary: var(--indigo600);
+  --color-text-muted: var(--indigo500);
+  --color-border:    var(--indigo400);
+  --color-divider:   var(--indigo200);
+  --color-surface:   var(--indigo50);
+  --color-success:   var(--green700);
+  --color-error:     var(--red700);
+  --color-warning:   var(--yellow700);
+
+  /* ── Spacing (8px grid) ── */
+  --space-xxxsmall:  2px;
+  --space-xxsmall:   4px;
+  --space-xsmall:    8px;
+  --space-small:    16px;
+  --space-medium:   24px;
+  --space-large:    32px;
+  --space-xlarge:   40px;
+  --space-xxlarge:  48px;
+  --space-xxxlarge: 64px;
+
+  /* ── Radius ── */
+  --radius-small:  2px;
+  --radius-medium: 4px;  /* kontrol, kartu */
+  --radius-large:  8px;  /* panel, menu */
+  --radius-xlarge: 16px;
+
+  /* ── Shadow (menu, dialog) ── */
+  --shadow-overlay: 0 4px 16px rgba(9, 9, 9, 0.12);
+
+  /* ── Motion ── */
+  --motion-fast:   120ms ease-out;
+  --motion-base:   200ms cubic-bezier(0.2, 0, 0, 1);
+  --motion-slow:   300ms cubic-bezier(0.2, 0, 0, 1);
+  --motion-exit:   150ms cubic-bezier(0.4, 0, 1, 1);
+
+  /* ── Z-index ── */
+  --z-base:    0;
+  --z-sticky:  10;
+  --z-popover: 20;
+  --z-modal:   40;
+  --z-toast:   50;
+
+  /* ── App card accent (default; override per card) ── */
+  --accent-color: var(--blue700);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

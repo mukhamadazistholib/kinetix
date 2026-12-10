@@ -1,0 +1,49 @@
+/* globals.css
+ * Reset minimal + integrasi Mirotone + font Kinetix
+ * Mirotone diimpor di komponen atau di sini via CDN lokal (lihat README setup)
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-open-sans), system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-surface);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Skip link aksesibilitas */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: var(--space-small);
+  z-index: var(--z-toast);
+  padding: var(--space-xxsmall) var(--space-small);
+  background: var(--color-action);
+  color: #fff;
+  border-radius: var(--radius-medium);
+  font-weight: 600;
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: var(--space-small);
+}
+
+/* Focus ring global — jangan pernah dihapus */
+:focus-visible {
+  outline: 4px solid var(--color-focus);
+  outline-offset: 2px;
+  border-radius: var(--radius-medium);
+}
