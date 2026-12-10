@@ -82,7 +82,7 @@ export default function MemberWelcome({ userName }: Props) {
         <div className="welcome-header">
           <p className="welcome-greeting">Welcome,</p>
           <h1 className="welcome-name">{firstName} 👋</h1>
-          <p className="welcome-subtitle">You have been added to this workspace. Let's get you started.</p>
+          <p className="welcome-subtitle">You have been added to this workspace. Let&apos;s get you started.</p>
         </div>
 
         {/* Step dots */}

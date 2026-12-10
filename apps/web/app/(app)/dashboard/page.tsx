@@ -42,7 +42,7 @@ export default async function DashboardPage() {
 
       {/* Today's check-in */}
       <section aria-labelledby="checkin-heading" className="dashboard-checkin app-card">
-        <h2 id="checkin-heading" className="dashboard-section-title">Today's check-in</h2>
+        <h2 id="checkin-heading" className="dashboard-section-title">Today&apos;s check-in</h2>
         <p className="dashboard-section-desc">Share your plan and blockers with the team.</p>
         <a href="/checkin" className="button button-primary">
           Send check-in

@@ -169,7 +169,7 @@ export default function AdminOnboarding({ userName }: Props) {
 
           {step.id === 'checkin' && (
             <p className="step-hint">
-              Send your first check-in — today's plan and any blockers.
+              Send your first check-in — today&apos;s plan and any blockers.
               Or <a href="/checkin">go to the Check-in page</a> directly.
             </p>
           )}

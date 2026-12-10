@@ -117,7 +117,7 @@ export default function CheckinClient() {
     <>
       {existing?.shared === 'true' && (
         <div className="checkin-sent-banner" role="status">
-          ✓ Today's check-in has been sent. You can still edit it.
+          ✓ Today&apos;s check-in has been sent. You can still edit it.
         </div>
       )}
 
@@ -138,7 +138,7 @@ export default function CheckinClient() {
         {/* Rencana */}
         <div className="form-group">
           <label htmlFor="plan" className="form-label">
-            Today's plan <span aria-hidden="true">*</span>
+            Today&apos;s plan <span aria-hidden="true">*</span>
           </label>
           <textarea
             id="plan"
